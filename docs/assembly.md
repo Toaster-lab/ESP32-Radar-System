@@ -1,7 +1,7 @@
 # assembly
 
 1. follow the wiring below
-2. print the two parts from the [CAD folder](../CAD)
+2. print the two parts from the [CAD folder](../CAD) : the sensor holder is from makerworld, not designed by me!!
 3. zip tie the sensor to the sensor holder
 
 ## wiring
