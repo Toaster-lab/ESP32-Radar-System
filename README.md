@@ -5,6 +5,9 @@ an ultrasonic sensor on a servo sweeps back and forth and shows the distances on
 ![radar website](docs/radar_website.png)
 
 ![radar build](docs/radar_build.png)
+## CAD
+
+**Onshape link:** [Onshape](https://cad.onshape.com/documents/337aec327dd3e811ed44ad64/w/f5da3029f5533b2866af33c9/e/df3982925d2218b830f51cb9?renderMode=0&uiState=6b161050cc8cf18a0a196525)
 
 ## parts
 
