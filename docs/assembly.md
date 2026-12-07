@@ -4,6 +4,10 @@
 2. print the two parts from the [CAD folder](../CAD) : the sensor holder is from makerworld, not designed by me!!
 3. zip tie the sensor to the sensor holder
 
+sensor holder:
+
+![sensor holder](sensor_holder.png)
+
 ## wiring
 
 ![wiring diagram](esp32_radar_wiring.png)
